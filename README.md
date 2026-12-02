@@ -18,13 +18,13 @@ HTML5
 CSS3
 JavaScript
 Backend
-
 Python
-Tools
 
+Tools
 Git
 GitHub
 VS Code
+
 📌 Projects
 Responsive Login Page
 OTP Login Website
